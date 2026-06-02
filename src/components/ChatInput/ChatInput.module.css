@@ -1,0 +1,41 @@
+.inputArea {
+  display: flex;
+  padding: 1rem 2rem;
+  background-color: #fff;
+  border-top: 1px solid #ddd;
+  gap: 10px;
+  backdrop-filter: blur(8px);
+}
+
+.inputField {
+  flex: 1;
+  padding: 12px 20px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+.inputField:focus {
+  border-color: #0084ff;
+}
+
+.sendButton {
+  padding: 10px 24px;
+  background-color: #0084ff;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.sendButton:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.sendButton:hover {
+  opacity: 0.9;
+}
