@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { Message } from "../types/message";
 
 export const useChat = () => {
-  const API_URL = import.meta.env.LLM_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL;
 
   const [messages, setMessages] = useState<Message[]>([]);
   const [isLoading, setIsLoading] = useState(false);
